@@ -1,35 +1,36 @@
-function initDatatable(table_id = ''){
+function initDatatable(){
     try {
         //Create datatable
-        if(table_id == '') {
-            table_id = 'table_user_list';
-        }
-        var table = $('#' + table_id).DataTable( {
+        var table = $('#table_assessment_list').DataTable( {
             language: {
                 "sZeroRecords"  :    "",
                 "emptyTable"    :     "",
                 "sSearch"       : "",
             },
             "destroy"        : true,
-            "searching"      : true,
+            "searching"      : false,
             "paging"         : false,
             "bInfo"          : false,
             "bFilter"        : true,
             "bSort"          : true,
-            "scrollY"        : '500px',
+            "scrollY"        : '400px',
             "scrollCollapse" : true,
             "order": [],
             "columnDefs"     : [
             {
-              "targets"     : [ 0,1 ],
-              "orderable"   : true,
-          }
-          ],
-          autoWidth: false,
-          "initComplete": function(settings, json) {
-          }
-      });
+                "targets"     : [ 0,1,3 ],
+                "orderable"   : false,
+            },
+            {
+                "targets"     : [ 2 ],
+                "orderable"   : true,
+            }
+            ],
+            autoWidth: true,
+            "initComplete": function(settings, json) {
+            }
+        });
     } catch (e) {
         alert('initDatatable' + e.message);
     }
-}
+} 
