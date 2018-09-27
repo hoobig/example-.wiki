@@ -41,3 +41,25 @@ function initDatatable(){
         alert('initDatatable' + e.message);
     }
 } 
+=============================================css
+.table-item-list .col-name {
+    min-width: 200px !important;
+    width: 200px !important;
+    max-width: 200px !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.table-item-list .col-description {
+    min-width: 200px !important;
+    width: 200px !important;
+    max-width: 200px !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.table-item-list .col-max-point {
+    min-width: 100px !important;
+    width: 100px !important;
+    max-width: 100px !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
